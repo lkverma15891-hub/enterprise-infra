@@ -1,0 +1,27 @@
+triggers:
+  - main
+
+pool: self hosted
+
+variable: 
+  acrName: myacr
+  imageName: myapp
+  tag: $(Build.BuildId)
+
+stages:
+  - stage:
+    displayName: Build and Push Image
+  - jobs:
+    - job:
+      steps:
+      - checkout: self
+      - task: docker
+        displayName: build and Push
+        inputs:
+        command: buildandpush
+        repository: $(imageName)
+
+      
+  
+  
+  

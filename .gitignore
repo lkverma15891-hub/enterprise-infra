@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# Terraform binary
+terraform.exe
+
+# OS / IDE
+.vscode/
+.idea/
+*.log
